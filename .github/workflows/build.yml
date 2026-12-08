@@ -58,10 +58,7 @@ jobs:
 
             - name: Generate AppIcon
               run: |
-                  echo "Installing appicon tool..."
-                  brew install Nonchalant/appicon/appicon
-                  echo "Generating AppIcon..."
-                  appicon app-icon.png --output-path ./PakePlus/Assets.xcassets/AppIcon.appiconset
+                  echo "AppIcon set pre-generated in repo; skipping appicon tool."
 
             - name: Build IPA Package
               run: |
