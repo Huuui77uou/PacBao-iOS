@@ -117,14 +117,14 @@
         }
     },
     "ios": {
-        "name": "PakePlus",
-        "showName": "PakePlus",
-        "version": "0.0.1",
-        "webUrl": "https://juejin.cn/",
-        "id": "com.oaikes.app",
+        "name": "ZYMonitor",
+        "showName": "服务器监控",
+        "version": "1.0.0",
+        "webUrl": "https://zy.20080213.xyz",
+        "id": "com.huiii.zy",
         "icon": "./app-icon.png",
-        "desc": "PakePlus Project by 1024xiaoshen",
-        "pubBody": "PakePlus ios build body",
+        "desc": "服务器监控 - zy.20080213.xyz",
+        "pubBody": "ZYMonitor iOS build",
         "isHtml": false,
         "debug": false
     },
