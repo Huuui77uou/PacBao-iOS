@@ -60,6 +60,13 @@ jobs:
               run: |
                   echo "AppIcon set pre-generated in repo; skipping appicon tool."
 
+            - name: Diagnose Asset Catalog
+              continue-on-error: true
+              run: |
+                  mkdir -p /tmp/assets-out
+                  xcrun actool PakePlus/Assets.xcassets --compile /tmp/assets-out --output-format human-readable-text --notices --warnings --errors --app-icon AppIcon --accent-color AccentColor --compress-pngs --development-region en --target-device iphone --target-device ipad --minimum-deployment-target 14.0 --platform iphoneos --output-partial-info-plist /tmp/assets-partial.plist 2>&1 || echo "ACTOOL_FAILED exit=$?"
+                  ls -la /tmp/assets-out || true
+
             - name: Build IPA Package
               run: |
                   export THEOS=$HOME/theos
