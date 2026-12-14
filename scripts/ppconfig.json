@@ -117,14 +117,14 @@
         }
     },
     "ios": {
-        "name": "ZYMonitor",
-        "showName": "服务器监控",
+        "name": "Muse",
+        "showName": "Muse",
         "version": "1.0.0",
-        "webUrl": "https://zy.20080213.xyz",
-        "id": "com.huiii.zy",
+        "webUrl": "https://muse.ai",
+        "id": "com.huiii.muse",
         "icon": "./app-icon.png",
-        "desc": "服务器监控 - zy.20080213.xyz",
-        "pubBody": "ZYMonitor iOS build",
+        "desc": "Muse - muse.ai (PakePlus)",
+        "pubBody": "Muse iOS build (PakePlus, muse.ai). Multi-open: clone branch, change ios.id/name/showName, rebuild.",
         "isHtml": false,
         "debug": false
     },
