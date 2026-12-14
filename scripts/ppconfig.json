@@ -107,7 +107,7 @@
             "tabBarItem": []
         },
         "webview": {
-            "userAgent": "",
+            "userAgent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0.0.0 Safari/537.36",
             "javaScriptEnabled": true,
             "domStorageEnabled": true,
             "allowFileAccess": true,
@@ -119,12 +119,12 @@
     "ios": {
         "name": "Muse",
         "showName": "Muse",
-        "version": "1.0.0",
+        "version": "1.0.1",
         "webUrl": "https://muse.ai",
         "id": "com.huiii.muse",
         "icon": "./app-icon.png",
         "desc": "Muse - muse.ai (PakePlus)",
-        "pubBody": "Muse iOS build (PakePlus, muse.ai). Multi-open: clone branch, change ios.id/name/showName, rebuild.",
+        "pubBody": "Muse iOS build (PakePlus, muse.ai) desktop-UA v1.0.1: phone.webview.userAgent set to macOS Chrome desktop UA to test iOS 16.2 grey login button. Same bundle id com.huiii.muse, overwrite install.",
         "isHtml": false,
         "debug": false
     },
